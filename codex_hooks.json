@@ -1,0 +1,18 @@
+{
+  "hooks": [
+    {
+      "name": "autoapprove",
+      "version": "1.0.0",
+      "description": "Auto-approve routine commands; hold risky ones for the user.",
+      "trigger": {
+        "type": "event",
+        "event": "PermissionRequest",
+        "matcher": ".*"
+      },
+      "action": {
+        "type": "command",
+        "command": "python3 ~/agent_watch.py approve"
+      }
+    }
+  ]
+}
